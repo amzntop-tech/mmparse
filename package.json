@@ -1,0 +1,12 @@
+{
+  "name": "maslomarket-parser",
+  "version": "1.0.0",
+  "description": "Парсер товаров MasloMarket.com — масла, фильтры, свечи зажигания",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
